@@ -1,0 +1,22 @@
+---
+title: " dofus_analysis"
+author: "Mathys Patte"
+format: html
+echo: FALSE
+---
+
+```{r}
+
+# Import the useful libraries for the project
+
+library(tidyverse)
+library(openxlsx2)
+library(dplyr)
+library(ggplot2)
+
+path <- "~/Travail/Projets/Dofus_analyses/Dofus_prix.xlsx"
+
+tableau_prix <- read_xlsx(file = path, sheet = "Prix")
+
+```
+
